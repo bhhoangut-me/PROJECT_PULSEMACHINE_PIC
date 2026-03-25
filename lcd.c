@@ -39,8 +39,6 @@ void LCD_SetCursor(unsigned char row, unsigned char col) {
     else addr = 0xC0 + (col - 1);
     LCD_Command(addr);
 }
-
-
 void LCD_Init() {
     __delay_ms(20);      
     LCD_Command(0x38);   

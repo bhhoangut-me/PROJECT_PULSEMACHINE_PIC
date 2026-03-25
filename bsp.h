@@ -4,10 +4,9 @@
 #define RS RA0
 #define EN RA1
 #define LCD_DATA PORTD
-#define SCK RC3
-#define SDO RC5
-#define SDI RC4
-#define FSYNC RC2
-#define TRANS RB0
+#define MODE RB0
+#define ON_OFF RB2
+#define PULSE_CHANNELA RB4
+#define PULSE_CHANNELB RB5
 #endif	
 

@@ -13,5 +13,5 @@ void LCD_Char(char data);
 void LCD_String(const char *str);
 void LCD_Clear();
 void LCD_SetCursor(unsigned char row, unsigned char col);
-
+void LCD_Print_Value(uint16_t num);
 #endif

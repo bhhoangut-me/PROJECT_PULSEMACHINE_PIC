@@ -1,14 +1,23 @@
 #include "interrupt.h"
-#include "mode.h"
+#include "mode_command.h"
 void __interrupt() func_mode(void){
-    if(INTF){
-        var_mode=(var_mode+1)%2;
-        if(!var_mode){ // MODE : SIN
-            generate_sinwave();
+    uint8_t dummy = PORTB;
+    if(RBIF){
+        if(!MODE){
+            mode = MODE_FREQUENCY;
         }
-        else{ // MODE : PULSE
-            generate_pulse();
+        else {
+            mode = MODE_DUTY_CYCLE;        
         }
-        INTF=0;
+        if(PULSE_CHANNELA) { 
+            if(!PULSE_CHANNELB){
+                counter_frequency = (counter_frequency + 1) % 20;
+            }
+            else {
+                counter_dutycycle = (counter_dutycycle + 19) % 20;
+            }
+        }
+        RBIF = 0;
+        update_flag = 1;
     }
 }

@@ -7,9 +7,9 @@
       <itemPath>lcd.h</itemPath>
       <itemPath>init.h</itemPath>
       <itemPath>bsp.h</itemPath>
-      <itemPath>SPI.h</itemPath>
-      <itemPath>mode.h</itemPath>
       <itemPath>interrupt.h</itemPath>
+      <itemPath>mode_command.h</itemPath>
+      <itemPath>update_frequency.h</itemPath>
     </logicalFolder>
     <logicalFolder name="ExternalFiles"
                    displayName="Important Files"
@@ -26,11 +26,12 @@
       <itemPath>main.c</itemPath>
       <itemPath>lcd.c</itemPath>
       <itemPath>init.c</itemPath>
-      <itemPath>SPI.c</itemPath>
-      <itemPath>mode.c</itemPath>
       <itemPath>interrupt.c</itemPath>
     </logicalFolder>
   </logicalFolder>
+  <sourceRootList>
+    <Elem>.</Elem>
+  </sourceRootList>
   <projectmakefile>Makefile</projectmakefile>
   <confs>
     <conf name="default" type="2">
@@ -148,7 +149,7 @@
         <property key="link-in-c-library" value="true"/>
         <property key="link-in-c-library-gcc" value=""/>
         <property key="link-in-peripheral-library" value="false"/>
-        <property key="managed-stack" value="false"/>
+        <property key="managed-stack" value="true"/>
         <property key="opt-xc8-linker-file" value="false"/>
         <property key="opt-xc8-linker-link_startup" value="false"/>
         <property key="opt-xc8-linker-serial" value=""/>
