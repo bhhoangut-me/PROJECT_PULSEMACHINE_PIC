@@ -4,12 +4,18 @@
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
             <file>file:/C:/Users/Administrator/Desktop/GIT/PULSE_MACHINE/main.c</file>
+            <file>file:/C:/Users/Administrator/Desktop/GIT/PULSE_MACHINE/bsp.h</file>
+            <file>file:/C:/Users/Administrator/Desktop/GIT/PULSE_MACHINE/update.h</file>
+            <file>file:/C:/Users/Administrator/Desktop/GIT/PULSE_MACHINE/update.c</file>
             <file>file:/C:/Users/Administrator/Desktop/GIT/PULSE_MACHINE/init.c</file>
             <file>file:/C:/Users/Administrator/Desktop/GIT/PULSE_MACHINE/interrupt.c</file>
             <file>file:/C:/Users/Administrator/Desktop/GIT/PULSE_MACHINE/lcd.h</file>
-            <file>file:/C:/Users/Administrator/Desktop/GIT/PULSE_MACHINE/update_frequency.h</file>
-            <file>file:/C:/Users/Administrator/Desktop/GIT/PULSE_MACHINE/SPI.h</file>
+            <file>file:/C:/Users/Administrator/Desktop/GIT/PULSE_MACHINE/interrupt.h</file>
+            <file>file:/C:/Users/Administrator/Desktop/GIT/PULSE_MACHINE/init.h</file>
+            <file>file:/C:/Users/Administrator/Desktop/GIT/PULSE_MACHINE/lcd.c</file>
+            <file>file:/C:/Users/Administrator/Desktop/GIT/PULSE_MACHINE/main.h</file>
             <file>file:/C:/Users/Administrator/Desktop/GIT/PULSE_MACHINE/mode_command.h</file>
+            <file>file:/C:/Users/Administrator/Desktop/GIT/PULSE_MACHINE/update_frequency.c</file>
         </group>
     </open-files>
 </project-private>

@@ -9,7 +9,8 @@
       <itemPath>bsp.h</itemPath>
       <itemPath>interrupt.h</itemPath>
       <itemPath>mode_command.h</itemPath>
-      <itemPath>update_frequency.h</itemPath>
+      <itemPath>update.h</itemPath>
+      <itemPath>main.h</itemPath>
     </logicalFolder>
     <logicalFolder name="ExternalFiles"
                    displayName="Important Files"
@@ -27,6 +28,7 @@
       <itemPath>lcd.c</itemPath>
       <itemPath>init.c</itemPath>
       <itemPath>interrupt.c</itemPath>
+      <itemPath>update.c</itemPath>
     </logicalFolder>
   </logicalFolder>
   <sourceRootList>
